@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log In - ASA High School</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="loginpage">
+    <header>
+        <div class="topbar">
+            <div class="logo">
+                <img src="IMG_8258-removebg-preview.png" alt="School Logo" class="icon">
+                <h1 class="schoolname">AlAmir Shakib Arslan Public HighSchool</h1>
+            </div>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html" class="item ">Home</a></li>
+                <li><a href="About.html" class="item">About Us</a></li>
+                <li><a href="sinup.html" class="item">Log In</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="maincard">
+    <div class="card">
+        <h2 class="card-title" id="titletext">Log In &amp; Sign Up</h2>
+        <div class="input1" id="namebox" style="display: none;">
+            <label>Full Name: </label>
+            <input type="text" id="fullname" placeholder="Enter Full Name">
+        </div>
+        <div class="input1">
+            <label>Username: </label>
+            <input type="text" id="username" placeholder="Enter Username">
+        </div>
+        <div class="input1">
+            <label>Password</label>
+            <input type="password" id="password" placeholder="Enter Password">
+        </div>
+        <p id="errortext" class="msg"></p>
+        <div class="loginbox" id="loginbox">
+            <button type="button" onclick="login()">Log In</button>
+            <button type="button" class="button2" onclick="showsignup(true)">Create Account</button>
+        </div>
+        <div class="signupbox" id="signupbox" style="display: none;">
+            <div class="input1">
+                <label>Role: </label>
+                <select id="role">
+                    <option value="Student">Student</option>
+                    <option value="Teacher">Teacher</option>
+                </select>
+            </div>
+            <button type="button" onclick="signup()">Save Account</button>
+            <button type="button" class="button3" onclick="getrandomuser()">Generate Username</button>
+            <button type="button" class="button2" onclick="showsignup(false)">Back to Log In</button>
+    </div>
+    </div>
+<script src="scrpit.js"></script>
+</body>
+</html>

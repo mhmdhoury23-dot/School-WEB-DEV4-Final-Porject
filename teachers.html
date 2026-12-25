@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard">
+    <header>
+        <div class="topbar">
+            <div class="logo">
+                <img src="IMG_8258-removebg-preview.png" alt="School Logo" class="icon">
+                <h1 class="schoolname">AlAmir Shakib Arslan Public HighSchool</h1>
+            </div>
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html" class="item active">Home</a></li>
+                <li><a href="About.html" class="item">About Us</a></li>
+                <li><a href="sinup.html" class="item">Log In</a></li>
+                <li><button onclick="logout()">Log Out</button></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="section1">
+        <h2 id="welcome">Welcome</h2>
+        <section>
+            <h3>Add Grade</h3>
+            <form id="gradeform">
+                <input type="text" id="gradestudent" placeholder="Student's Full Name">
+                <input type="text" id="gradesubject" placeholder="Subject">
+                <input type="number" id="score" step="0.5" max="20" placeholder="Score /20">
+                <button type="submit">Add Grade</button>
+            </form>
+            <ul id="teachergrades"></ul>
+        </section>
+        <section>
+            <h3>Add Agenda</h3>
+            <form id="agendaform">
+                <input type="text" id="agendatitle" placeholder="Agenda">
+                <input type="text" id="duedate" placeholder="Due Date">
+                <button type="submit">Add Agenda</button>
+            </form>
+            <ul id="teacheragenda"></ul>
+        </section>
+    </main>
+    <footer id="contact">
+        <div class="footcontent">
+            <div class="footsection">
+                <h4>AlAmir Shakib Arslan Public High School</h4>
+                <p>Email: alamirshakibirslanschool@hotmail.com</p>
+                <p>Location: Ain ElTineh, Beirut</p>
+                <p>Phone:+961 1 791 900 </p>
+            </div>
+            <div class="footsection">
+                <h4>Socials</h4>
+                <p><a href="https://www.facebook.com/shakibirslanschool/">Facebook</a></p>
+            </div>
+        </div>
+        <div class="bottom"> 
+            <p>&copy; 2026 Mohammad AlHoury Abu ElNasr. Grade 12 GS.</p>          
+        </div>
+    </footer>
+    <script src="scrpit.js"></script>
+</body>
+</html>
